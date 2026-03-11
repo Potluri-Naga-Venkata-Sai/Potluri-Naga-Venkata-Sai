@@ -3,8 +3,8 @@
 - 🌱 I’m currently learning c++ and DSA
 - 💞️ I’m looking to collaborate on to improve my skills
 - 📫 How to reach me nagavenkatasaipotluri@gmail.com
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+- 👉 Portfolio Live Link [sai-s-portfolio-tan.vercel.app](https://sai-s-portfolio-tan.vercel.app/)
+- ⚡ Fun fact: Ready to dive into the futuristic world...
 
 <!---
 Potluri-Naga-Venkata-Sai/Potluri-Naga-Venkata-Sai is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
