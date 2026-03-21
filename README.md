@@ -3,7 +3,7 @@
 - 🌱 I’m currently learning c++ and DSA
 - 💞️ I’m looking to collaborate on to improve my skills
 - 📫 How to reach me nagavenkatasaipotluri@gmail.com
-- 👉 Portfolio Live Link [sai-s-portfolio-tan.vercel.app](https://sai-s-portfolio-tan.vercel.app/)
+- 👉 Portfolio Live Link [sai-s-portfolio-tan.vercel.app](https://portfolio-snowy-five-54.vercel.app/)
 - ⚡ Fun fact: Ready to dive into the futuristic world...
 
 <!---
