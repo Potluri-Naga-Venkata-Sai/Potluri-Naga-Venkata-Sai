@@ -254,4 +254,9 @@ Backing this is a strong software engineering and problem-solving foundation —
 
 <div align="center">
 
-<a href
+<a href="https://nagavenkatasai.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-22c55e?style=for-the-badge&logo=vercel&logoColor=0e0e0e" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/naga-venkata-sai-potluri"><img src="https://img.shields.io/badge/LINKEDIN-1a1919?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="mailto:nagavenkatasaipotluri@gmail.com"><img src="https://img.shields.io/badge/EMAIL-1a1919?style=for-the-badge&logo=gmail&logoColor=22c55e" alt="Email" /></a>
+<a href="https://github.com/Potluri-Naga-Venkata-Sai"><img src="https://img.shields.io/badge/GITHUB-1a1919?style=for-the-badge&logo=github&logoColor=22c55e" alt="GitHub" /></a>
+
+</div>
