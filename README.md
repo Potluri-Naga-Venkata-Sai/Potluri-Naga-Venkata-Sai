@@ -1,145 +1,234 @@
 <div align="center">
 
-Naga Venkata Sai Potluri
+# Naga Venkata Sai Potluri
 
-Robotics & Automation Engineer · AI & Software Developer · Machine Learning & Data Science
+### Robotics & Automation Engineer · AI & Software Developer
 
-B.Tech CSE (AI & ML) · Lovely Professional University · Class of 2027 · CGPA: 8.02 · Open to Opportunities
+B.Tech CSE (AI & ML) · Lovely Professional University · Class of 2027 · CGPA: 8.02 · *Open to Opportunities*
 
-Portfolio
-LinkedIn
+<br>
 
-LeetCode
-Kaggle
-HackerRank
-GeeksforGeeks
+[[https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white]](https://nagavenkatasai.vercel.app/)
+[[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white]](https://www.linkedin.com/in/naga-venkata-sai-potluri)
+[[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white]](mailto:nagavenkatasaipotluri@gmail.com)
+[[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white]](https://github.com/Potluri-Naga-Venkata-Sai)
 
-Robotics CV · AI / ML CV · Video Portfolio
+[[https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black]](https://leetcode.com/u/Naga_Venkata_Sai/)
+[[https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white]](https://www.kaggle.com/potlurisai)
+[[https://img.shields.io/badge/HackerRank-2EC866?style=flat-square&logo=hackerrank&logoColor=white]](https://www.hackerrank.com/profile/nagavenkatasaip1)
+[[https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white]](https://www.geeksforgeeks.org/profile/nagavenkataht5c)
+
+<br>
+
+[Robotics CV](https://nagavenkatasai.vercel.app/cv-robotics.pdf) · [AI / ML CV](https://nagavenkatasai.vercel.app/cv-aiml.pdf) · [Video Portfolio](https://drive.google.com/file/d/1SFNJbVUM0eo1OreCMr3veQY7eZYIgLA0/view?usp=sharing)
 
 </div>
 
-About Me
+<br>
 
-Hi! I'm Naga Venkata Sai Potluri, a Robotics & Automation Engineer and AI & Software Developer pursuing my B.Tech in Computer Science & Engineering (AI & ML) at Lovely Professional University (CGPA: 8.02, Class of 2027).
+---
 
-Robotics & Automation: Built an autonomous 6-axis robotic arm controller with inverse kinematics and Dijkstra motion planning (Project Atlas, 34.4% faster execution) alongside Human-in-the-Loop automation workflows using Make.com, Automation Anywhere, UiPath, and Google Gemini.
+## About Me
 
-AI / ML & Full Stack: Trained PyTorch vision models (MobileNetV3-Large timber defect sorting), fine-tuned BERT/GPT models during my NLP internship at Algo Tutor Academy (up to 89% accuracy), and shipped Crackly, a full-stack AI interview platform.
+Hi! I'm **Naga Venkata Sai Potluri**, a Robotics & Automation Engineer and AI & Software Developer pursuing my B.Tech in Computer Science & Engineering (AI & ML) at **Lovely Professional University** (CGPA: **8.02**, Class of 2027).
 
-Software Engineering & DSA: 500+ DSA problems solved across LeetCode, GeeksforGeeks, and HackerRank (Gold Badges in Python, Problem Solving, and C++), with hands-on systems work in C++, Java, Python, SQL, FastAPI, Docker, and AWS.
+I build intelligent systems across robotics, automation, computer vision, and generative AI — from an autonomous 6-axis robotic arm controller with inverse kinematics and Dijkstra motion planning (**Project Atlas**, 34.4% faster execution) to Human-in-the-Loop automation workflows using **Make.com**, **Automation Anywhere**, **UiPath**, and **Google Gemini**. In AI/ML, I've trained PyTorch vision models (**MobileNetV3-Large** timber defect sorting), fine-tuned **BERT/GPT** models during my NLP internship at **Algo Tutor Academy**, and shipped **Crackly**, a full-stack AI interview platform.
 
-Experience
+Backing this is a strong software engineering and problem-solving foundation — **500+ DSA problems solved** across LeetCode, GeeksforGeeks, and HackerRank (Gold Badges in Python, Problem Solving, and C++), with hands-on systems work in **C++, Java, Python, SQL, FastAPI, Docker, and AWS**.
 
-AI-Powered NLP Intern — Algo Tutor Academy (Jun 2025 – Aug 2025)
+<br>
 
-Built NLP preprocessing pipelines (tokenization, stemming, lemmatization) and implemented classical ML classifiers alongside deep learning architectures (RNNs, LSTMs, Transformers).
+---
 
-Fine-tuned BERT and GPT models and delivered end-to-end NLP applications achieving up to 89% accuracy.
+## Experience
 
-Featured Projects (13)
+### AI-Powered NLP Intern — Algo Tutor Academy
+*Jun 2025 – Aug 2025*
 
-Robotics & Automation
+- Built NLP preprocessing pipelines including tokenization, stemming, and lemmatization.
+- Implemented classical ML classifiers and deep learning architectures (RNNs, LSTMs, Transformers) and fine-tuned **BERT** and **GPT** models.
+- Delivered end-to-end NLP applications achieving up to **89% accuracy**.
 
-Project Atlas — Autonomous 6-Axis Robot Controller — Fault-resilient Python mission controller for the ATLAS-6R 6-axis industrial robot arm featuring inverse kinematics, swept-collision checking, Dijkstra 3D waypoint routing (34.4% faster execution), bounded sensor noise compensation, and gripper-slip recovery. Python JavaScript IK & Dijkstra Three.js
+<br>
 
-LinkedIn AI Automation Engine — Automated Make.com content pipeline that curates daily industry news, ranks sources with Google Gemini, drafts posts, and routes them through Human-in-the-Loop (HITL) webhook email approval with Data Store deduplication. Make.com Gemini NewsAPI HITL Webhooks
+---
 
-AI / ML & Computer Vision
+## Projects
 
-Wood Knot & Decay Defect Detection System — Real-time lumber inspection web app powered by a trained MobileNetV3-Large PyTorch model and FastAPI backend classifying five timber surface defects with severity grading, confidence gauges, and Chart.js probability charts. PyTorch MobileNetV3 FastAPI Chart.js
+### Robotics & Automation
 
-AI Plant Health Detection — Computer vision and deep learning CNN system that detects crop diseases from leaf images for early intervention. TensorFlow CNN OpenCV
+| Project | Description | Tech Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **Project Atlas — Autonomous 6-Axis Robot Controller** | Fault-resilient Python mission controller for the ATLAS-6R 6-axis industrial robot arm with inverse kinematics, swept-collision checking, Dijkstra 3D waypoint routing (34.4% faster execution), sensor noise compensation, and gripper-slip recovery. | Python, JavaScript, IK & Dijkstra, Three.js | [GitHub](https://github.com/Potluri-Naga-Venkata-Sai/Naga_Venkata_Sai-s_Project_Atlas) |
+| **LinkedIn AI Automation Engine** | End-to-end Make.com content pipeline that curates daily industry news, ranks sources with Google Gemini, drafts posts, and routes them through Human-in-the-Loop (HITL) email webhook approval with Data Store deduplication. | Make.com, Gemini, NewsAPI, HITL Webhooks | [GitHub](https://github.com/Potluri-Naga-Venkata-Sai/LinkedIn-AI-Automation) |
 
-News Article Summarizer · Live Demo — Transformer-based NLP web app extracting news articles from URLs and generating concise abstractive summaries. Python Streamlit Hugging Face BeautifulSoup
+<br>
 
-Mood-Based Telugu Songs Recommendation · Live Demo — Interactive ML mood-classification app recommending Telugu songs based on user emotions and preferences. Python Pandas Machine Learning Streamlit
+### AI / ML & Computer Vision
 
-Climate Risk Dashboard — Interactive dashboard analyzing temperature anomalies, CO₂ trends, and extreme weather indicators with ML-based forecasting. Python Data Visualization Forecasting
+| Project | Description | Tech Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **Wood Knot & Decay Defect Detection System** | Real-time lumber inspection web app using a trained MobileNetV3-Large PyTorch model and FastAPI backend to classify 5 timber defects with severity grading, confidence gauges, and Chart.js charts. | PyTorch, MobileNetV3, FastAPI, Chart.js | [GitHub](https://github.com/Potluri-Naga-Venkata-Sai/wood_knot_defect_detection_system) |
+| **AI Plant Health Detection** | Computer vision and deep learning CNN system that detects crop diseases from leaf images for early intervention. | TensorFlow, CNN, OpenCV | [GitHub](https://github.com/Potluri-Naga-Venkata-Sai/AI-driven-Plant-health-detection) |
+| **News Article Summarizer** | Transformer-based NLP web app extracting news articles from URLs and generating concise abstractive summaries. | Python, Streamlit, Hugging Face, BeautifulSoup | [GitHub](https://github.com/Potluri-Naga-Venkata-Sai/News_Article_Summarizer) · [Live](https://news-article-summarizer-gd37.onrender.com/) |
+| **Mood-Based Telugu Songs Recommendation** | Interactive ML mood-classification app recommending Telugu songs based on user emotions and preferences. | Python, Pandas, ML, Streamlit | [GitHub](https://github.com/Potluri-Naga-Venkata-Sai/Mood-based-Telugu-Songs-Suggestion) · [Live](https://mood-based-telugu-songs-suggestion-fdawohzkelrctwjjbk8xkz.streamlit.app/) |
+| **Climate Risk Dashboard** | Interactive dashboard analyzing temperature anomalies, CO₂ trends, and extreme weather indicators with ML forecasting. | Python, Data Viz, Forecasting | [GitHub](https://github.com/Potluri-Naga-Venkata-Sai/Climate_Risk_Dashboard_Project) |
 
-Web & Full Stack
+<br>
 
-Crackly — AI Interview Preparation Platform · Live Demo — Full-stack AI interview platform with voice-to-voice mock interviews, resume parsing, 10+ assessment modules (DSA, SQL, System Design), and a curated job board powered by GPT-4o, Gemini, Whisper, and PlayHT. Next.js TypeScript FastAPI Supabase OpenAI Whisper
+### Web & Full Stack
 
-Fieldnote — Product Home Page · Live Demo — Responsive dark/light landing page for a local-first audio-to-insight research tool with custom CSS theming, glassmorphic floating dock, and interactive demo preview. React 19 TypeScript Vite Tailwind CSS v4
+| Project | Description | Tech Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **Crackly — AI Interview Preparation Platform** | Full-stack AI interview platform with voice-to-voice mock interviews, resume parsing, 10+ assessment modules (DSA, SQL, System Design), and a curated job board powered by GPT-4o, Gemini, Whisper, and PlayHT. | Next.js, TypeScript, FastAPI, Supabase, OpenAI, Whisper | [GitHub](https://github.com/Potluri-Naga-Venkata-Sai/Crackly) · [Live](https://crackly-woad.vercel.app/) |
+| **Fieldnote — Product Home Page** | Responsive dark/light landing page for a local-first audio-to-insight research tool with custom CSS theming, glassmorphic floating dock, and interactive demo preview. | React 19, TypeScript, Vite, Tailwind CSS v4 | [GitHub](https://github.com/Potluri-Naga-Venkata-Sai/AcdyOn-Frontend-Assessment) · [Live](https://acdy-on-frontend-assessment.vercel.app/) |
 
-Systems, Analytics & Languages (C++ / Java / Python)
+<br>
 
-Sol — C++ MQTT Broker — Lightweight non-blocking MQTT v3.1.1 IoT message broker built from scratch in C++ with a macOS kqueue event loop, binary serialization, and custom Trie wildcard topic routing (+, #). C++ CMake kqueue Trie
+### Systems, Analytics & Languages (C++ / Java / Python)
 
-Smart Delivery System — Java enterprise logistics system (Model-DAO-Service) featuring Dijkstra shortest-path routing, LRU caching, JDBC connection pooling, multithreaded task execution, and role-based auth. Java 8+ Maven MySQL JDBC
+| Project | Description | Tech Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **Sol — C++ MQTT Broker** | Lightweight non-blocking MQTT v3.1.1 IoT message broker built from scratch in C++ with a macOS `kqueue` event loop, binary serialization, and custom Trie wildcard topic routing (`+`, `#`). | C++, CMake, kqueue, Trie | [GitHub](https://github.com/Potluri-Naga-Venkata-Sai/MQTT-Broker) |
+| **Smart Delivery System** | Java enterprise logistics system (Model-DAO-Service) with Dijkstra shortest-path routing, LRU caching, JDBC connection pooling, multithreaded task execution, and role-based auth. | Java 8+, Maven, MySQL, JDBC | [GitHub](https://github.com/Potluri-Naga-Venkata-Sai/Smart_Delivery_System) |
+| **End-to-End Supply Chain Analytics** | Enterprise BI platform on a 3NF schema (96,069+ records, 10 tables) with Python ETL, 30 T-SQL queries, ABC Pareto, OTIF tracking, and Power BI / Chart.js dashboards. | Python ETL, DuckDB, T-SQL, Power BI, Chart.js | [GitHub](https://github.com/Potluri-Naga-Venkata-Sai/End-to-End-Supply-Chain-Analytics) |
+| **PII Redaction Tool** | Automated Python PII detection and anonymization pipeline for financial DOCX files preserving layout and tables using Presidio, spaCy NER, custom PAN/Aadhaar/CIN recognizers, and Faker (`en_IN`) (75.0% precision). | Python, python-docx, Presidio, spaCy, Faker | [GitHub](https://github.com/Potluri-Naga-Venkata-Sai/pii-redaction-tool) |
 
-End-to-End Supply Chain Analytics — Enterprise BI platform built on a 3NF schema (96,069+ records across 10 tables), Python ETL pipelines, 30 analytical T-SQL queries, ABC Pareto classification, OTIF tracking, and Power BI / Chart.js dashboards. Python ETL DuckDB T-SQL Power BI Chart.js
+<br>
 
-PII Redaction Tool — Automated Python PII detection and anonymization pipeline for financial DOCX documents preserving layout and tables using Microsoft Presidio, spaCy NER, custom PAN/Aadhaar/CIN recognizers, and Faker (en_IN) (75.0% precision). Python python-docx Presidio spaCy Faker
+---
 
-Technical Skills
+## Technical Skills
 
-Category
+**Languages**
 
-Skills
+[https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white]
+[https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black]
+[https://img.shields.io/badge/Java_8+-ED8B00?style=flat-square&logo=openjdk&logoColor=white]
+[https://img.shields.io/badge/Python_3-3776AB?style=flat-square&logo=python&logoColor=white]
+[https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white]
+[https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black]
+[https://img.shields.io/badge/SQL-4479A1?style=flat-square]
+[https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white]
+[https://img.shields.io/badge/Golang-00ADD8?style=flat-square&logo=go&logoColor=white]
 
-Languages
+**Robotics & Automation**
 
-C++, C, Java 8+, Python 3, TypeScript, JavaScript, SQL, MongoDB, Golang
+[https://img.shields.io/badge/Inverse_Kinematics-1E293B?style=flat-square]
+[https://img.shields.io/badge/Motion_Planning-1E293B?style=flat-square]
+[https://img.shields.io/badge/Dijkstra's_Algorithm-1E293B?style=flat-square]
+[https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white]
+[https://img.shields.io/badge/Automation_Anywhere-1A1A1A?style=flat-square]
+[https://img.shields.io/badge/UiPath-FA4616?style=flat-square&logo=uipath&logoColor=white]
+[https://img.shields.io/badge/Make.com-6D00CC?style=flat-square&logo=make&logoColor=white]
+[https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white]
+[https://img.shields.io/badge/RPA-4B8BBE?style=flat-square]
 
-Robotics & Automation
+**AI & Machine Learning**
 
-Inverse Kinematics, Motion Planning, Dijkstra's Algorithm, Robotics Simulation, Three.js, Automation Anywhere, RPA, UiPath, Make.com, n8n
+[https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white]
+[https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white]
+[https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black]
+[https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white]
+[https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white]
+[https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white]
+[https://img.shields.io/badge/spaCy-09A3D5?style=flat-square]
+[https://img.shields.io/badge/NLTK-3B7A57?style=flat-square]
+[https://img.shields.io/badge/Computer_Vision-4F46E5?style=flat-square]
+[https://img.shields.io/badge/NLP-4F46E5?style=flat-square]
+[https://img.shields.io/badge/LLMs_%26_Agentic_AI-7C3AED?style=flat-square]
 
-AI & ML
+**Web, APIs & Frameworks**
 
-PyTorch, Torchvision, TensorFlow, Hugging Face, scikit-learn, NumPy, Pandas, spaCy, NLTK, Computer Vision, NLP, LLMs & Agentic AI
+[https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white]
+[https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white]
+[https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white]
+[https://img.shields.io/badge/Next.js_15-000000?style=flat-square&logo=nextdotjs&logoColor=white]
+[https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black]
+[https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white]
+[https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white]
+[https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white]
+[https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white]
+[https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white]
 
-Web, APIs & Frameworks
+**Cloud, DevOps & Tools**
 
-FastAPI, Flask, Streamlit, Next.js 15, React 19, Node.js, Vite, Tailwind CSS, Supabase, REST APIs, Chart.js, Recharts
+[https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white]
+[https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white]
+[https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white]
+[https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white]
+[https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white]
+[https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white]
+[https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white]
+[https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black]
 
-Cloud & DevOps
+**Core CS Concepts:** DSA (500+ Solved) · Operating Systems · OOPs · Computer Networks · DBMS · System Design
 
-AWS, Docker, Kubernetes, CI/CD, GitHub Actions, Vercel
+<br>
 
-Tools
+---
 
-Git, GitHub, Jupyter Notebook, VS Code, Power BI, MediaPipe, Monaco Editor
+## Certifications
 
-Core CS
+| Certification | Issuer | Year | Credential ID |
+| :--- | :--- | :---: | :--- |
+| **Building AI Agents and Agentic Workflows** | IBM · Coursera | 2026 | — |
+| **Agentic AI Certified Foundations Associate** | Oracle University | 2026 | `103458040AAI26OFA` |
+| **Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate** | Oracle University | 2026 | `103458040OCI25AICFA` |
+| **Introduction to Software Engineering** | IBM · Coursera | 2026 | `DIW247M1WYOK` |
+| **Certified Essentials Automation Professional** | Automation Anywhere | 2025 | `AAESSE2024A360 - 167790946` |
+| **AI-Powered NLP** | Algo Tutor Academy | 2025 | — |
+| **Advanced Data Science & Generative AI** | Algo Tutor Academy | 2025 | — |
+| **SQL (Basic)** | HackerRank | 2024 | — |
+| **Mastering in C: Basic to Beyond** | CSE Pathsha | 2024 | — |
+| **Introduction to Python** | Programming Course | 2024 | — |
+| **Responsive Web Design** | freeCodeCamp | 2024 | — |
 
-DSA (500+ Solved), Operating Systems, OOPs, Computer Networks, DBMS, System Design
+<br>
 
-Certifications (11)
+---
 
-Building AI Agents and Agentic Workflows — IBM · Coursera (2026)
+## Education
 
-Agentic AI Certified Foundations Associate — Oracle University (2026 · ID: 103458040AAI26OFA)
+- **B.Tech in Computer Science & Engineering (AI & ML)** — Lovely Professional University, Jalandhar, Punjab *(2023 – Present)* · **CGPA: 8.02 / 10**
+- **Higher Secondary (Class 12)** — Sarada Educational Institutions, Vijayawada, Andhra Pradesh *(2021 – 2023)* · **78.4%**
+- **Secondary (Class 10)** — Sri Chaitanya Educational Institutions, Vijayawada, Andhra Pradesh *(2020 – 2021)* · **99.9%**
 
-Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate — Oracle University (2026 · ID: 103458040OCI25AICFA)
+<br>
 
-Introduction to Software Engineering — IBM · Coursera (2026 · ID: DIW247M1WYOK)
+---
 
-Certified Essentials Automation Professional — Automation Anywhere (2025 · ID: AAESSE2024A360 - 167790946)
+## Achievements & GitHub Stats
 
-AI-Powered NLP — Algo Tutor Academy (2025)
+- **500+ DSA Problems Solved** across LeetCode, GeeksforGeeks, and HackerRank.
+- **3 Gold HackerRank Badges** (Python, Problem Solving, C++) · **5★ C++**, **4★ Python**, and **4★ C**.
 
-Advanced Data Science & Generative AI — Algo Tutor Academy (2025)
-
-SQL (Basic) — HackerRank (2024)
-
-Mastering in C: Basic to Beyond — CSE Pathsha (2024)
-
-Introduction to Python — Programming Course (2024)
-
-Responsive Web Design — freeCodeCamp (2024)
-
-Education & Achievements
-
-B.Tech in CSE (AI & ML) — Lovely Professional University, Jalandhar, Punjab (2023 – Present · CGPA: 8.02 / 10)
-
-500+ DSA Problems Solved across LeetCode, GeeksforGeeks, and HackerRank
-
-3 Gold HackerRank Badges (Python, Problem Solving, C++) · 5★ C++, 4★ Python, 4★ C
-
-GitHub Activity
+<br>
 
 <div align="center">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Potluri-Naga-Venkata-Sai&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Potluri-Naga-Venkata-Sai&layout=compact&theme=tokyonight&hide_border=true" />
+</div>
+
+<div align="center">
+<img src="https://github-readme-streak-stats.demolab.com/?user=Potluri-Naga-Venkata-Sai&theme=tokyonight&hide_border=true" />
+</div>
+
+<div align="center">
+<img src="https://komarev.com/ghpvc/?username=Potluri-Naga-Venkata-Sai&style=flat-square&color=blueviolet" alt="Profile views" />
+</div>
+
+<br>
+
+---
+
+## Let's Connect
+
+<div align="center">
+
+[[https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white]](https://nagavenkatasai.vercel.app/)
+[[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white]](https://www.linkedin.com/in/naga-venkata-sai-potluri)
+[[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white]](mailto:nagavenkatasaipotluri@gmail.com)
+[[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white]](https://github.com/Potluri-Naga-Venkata-Sai)
 
 </div>
