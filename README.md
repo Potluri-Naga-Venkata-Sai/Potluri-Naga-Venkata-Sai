@@ -1,24 +1,34 @@
 <div align="center">
 
-# Naga Venkata Sai Potluri
+```text
+● ● ●   >_ PORTFOLIO TERMINAL
 
-### Robotics & Automation Engineer · AI & Software Developer
+  ███╗   ██╗ █████╗  ██████╗  █████╗
+  ████╗  ██║██╔══██╗██╔════╝ ██╔══██╗
+  ██╔██╗ ██║███████║██║  ███╗███████║
+  ██║╚██╗██║██╔══██║██║   ██║██╔══██║
+  ██║ ╚████║██║  ██║╚██████╔╝██║  ██║
+  ╚═╝  ╚═══╝╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═╝
 
-B.Tech CSE (AI & ML) · Lovely Professional University · Class of 2027 · CGPA: 8.02 · *Open to Opportunities*
+  Naga@portfolio:~$ whoami
+  Naga Venkata Sai Potluri — Robotics & Automation Engineer | AI & Software Developer
+  B.Tech CSE (AI & ML) · Lovely Professional University · Class of 2027 · CGPA: 8.02
+  Status: Open to Opportunities ▊
+```
 
 <br>
 
-<a href="https://nagavenkatasai.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/naga-venkata-sai-potluri"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-<a href="mailto:nagavenkatasaipotluri@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://github.com/Potluri-Naga-Venkata-Sai"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://nagavenkatasai.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-22c55e?style=for-the-badge&logo=vercel&logoColor=0e0e0e" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/naga-venkata-sai-potluri"><img src="https://img.shields.io/badge/LINKEDIN-1a1919?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="mailto:nagavenkatasaipotluri@gmail.com"><img src="https://img.shields.io/badge/EMAIL-1a1919?style=for-the-badge&logo=gmail&logoColor=22c55e" alt="Email" /></a>
+<a href="https://github.com/Potluri-Naga-Venkata-Sai"><img src="https://img.shields.io/badge/GITHUB-1a1919?style=for-the-badge&logo=github&logoColor=22c55e" alt="GitHub" /></a>
 
 <br>
 
-<a href="https://leetcode.com/u/Naga_Venkata_Sai/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-<a href="https://www.kaggle.com/potlurisai"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
-<a href="https://www.hackerrank.com/profile/nagavenkatasaip1"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=flat-square&logo=hackerrank&logoColor=white" alt="HackerRank" /></a>
-<a href="https://www.geeksforgeeks.org/profile/nagavenkataht5c"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" /></a>
+<a href="https://leetcode.com/u/Naga_Venkata_Sai/"><img src="https://img.shields.io/badge/LeetCode-1a1919?style=flat-square&logo=leetcode&logoColor=6bff8f" alt="LeetCode" /></a>
+<a href="https://www.kaggle.com/potlurisai"><img src="https://img.shields.io/badge/Kaggle-1a1919?style=flat-square&logo=kaggle&logoColor=6bff8f" alt="Kaggle" /></a>
+<a href="https://www.hackerrank.com/profile/nagavenkatasaip1"><img src="https://img.shields.io/badge/HackerRank-1a1919?style=flat-square&logo=hackerrank&logoColor=6bff8f" alt="HackerRank" /></a>
+<a href="https://www.geeksforgeeks.org/profile/nagavenkataht5c"><img src="https://img.shields.io/badge/GeeksforGeeks-1a1919?style=flat-square&logo=geeksforgeeks&logoColor=6bff8f" alt="GeeksforGeeks" /></a>
 
 <br><br>
 
@@ -32,7 +42,7 @@ B.Tech CSE (AI & ML) · Lovely Professional University · Class of 2027 · CGPA:
 
 ---
 
-## About Me
+## `>_ whoami`
 
 Hi! I'm **Naga Venkata Sai Potluri**, a Robotics & Automation Engineer and AI & Software Developer pursuing my B.Tech in Computer Science & Engineering (AI & ML) at **Lovely Professional University** (CGPA: **8.02**, Class of 2027).
 
@@ -44,7 +54,7 @@ Backing this is a strong software engineering and problem-solving foundation —
 
 ---
 
-## Experience
+## `>_ experience`
 
 ### AI-Powered NLP Intern — Algo Tutor Academy
 *Jun 2025 – Aug 2025*
@@ -57,9 +67,9 @@ Backing this is a strong software engineering and problem-solving foundation —
 
 ---
 
-## Projects
+## `>_ projects`
 
-### Robotics & Automation
+### `▸ robotics` — Robotics & Automation
 
 | Project | Description | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
@@ -68,7 +78,7 @@ Backing this is a strong software engineering and problem-solving foundation —
 
 <br>
 
-### AI / ML & Computer Vision
+### `▸ aiml` — AI / ML & Computer Vision
 
 | Project | Description | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
@@ -80,7 +90,7 @@ Backing this is a strong software engineering and problem-solving foundation —
 
 <br>
 
-### Web & Full Stack
+### `▸ web` — Web & Full Stack
 
 | Project | Description | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
@@ -89,7 +99,7 @@ Backing this is a strong software engineering and problem-solving foundation —
 
 <br>
 
-### Systems, Analytics & Languages (C++ / Java / Python)
+### `▸ systems` — Systems, Analytics & Languages (C++ / Java / Python)
 
 | Project | Description | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
@@ -102,84 +112,87 @@ Backing this is a strong software engineering and problem-solving foundation —
 
 ---
 
-## Technical Skills
+## `>_ skills`
 
 **Languages**
 
 <p>
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
-<img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C" />
-<img src="https://img.shields.io/badge/Java_8%2B-ED8B00?style=flat-square" alt="Java 8+" />
-<img src="https://img.shields.io/badge/Python_3-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square" alt="SQL" />
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-<img src="https://img.shields.io/badge/Golang-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Golang" />
+<img src="https://img.shields.io/badge/C%2B%2B-1a1919?style=flat-square&logo=cplusplus&logoColor=6bff8f" alt="C++" />
+<img src="https://img.shields.io/badge/C-1a1919?style=flat-square&logo=c&logoColor=6bff8f" alt="C" />
+<img src="https://img.shields.io/badge/Java_8%2B-1a1919?style=flat-square" alt="Java 8+" />
+<img src="https://img.shields.io/badge/Python_3-1a1919?style=flat-square&logo=python&logoColor=6bff8f" alt="Python 3" />
+<img src="https://img.shields.io/badge/TypeScript-1a1919?style=flat-square&logo=typescript&logoColor=6bff8f" alt="TypeScript" />
+<img src="https://img.shields.io/badge/JavaScript-1a1919?style=flat-square&logo=javascript&logoColor=6bff8f" alt="JavaScript" />
+<img src="https://img.shields.io/badge/SQL-1a1919?style=flat-square" alt="SQL" />
+<img src="https://img.shields.io/badge/MongoDB-1a1919?style=flat-square&logo=mongodb&logoColor=6bff8f" alt="MongoDB" />
+<img src="https://img.shields.io/badge/Golang-1a1919?style=flat-square&logo=go&logoColor=6bff8f" alt="Golang" />
 </p>
 
 **Robotics & Automation**
 
 <p>
-<img src="https://img.shields.io/badge/Inverse_Kinematics-1E293B?style=flat-square" alt="Inverse Kinematics" />
-<img src="https://img.shields.io/badge/Motion_Planning-1E293B?style=flat-square" alt="Motion Planning" />
-<img src="https://img.shields.io/badge/Dijkstra%27s_Algorithm-1E293B?style=flat-square" alt="Dijkstra's Algorithm" />
-<img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
-<img src="https://img.shields.io/badge/Automation_Anywhere-1A1A1A?style=flat-square" alt="Automation Anywhere" />
-<img src="https://img.shields.io/badge/UiPath-FA4616?style=flat-square&logo=uipath&logoColor=white" alt="UiPath" />
-<img src="https://img.shields.io/badge/Make.com-6D00CC?style=flat-square" alt="Make.com" />
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
-<img src="https://img.shields.io/badge/RPA-4B8BBE?style=flat-square" alt="RPA" />
+<img src="https://img.shields.io/badge/Inverse_Kinematics-1a1919?style=flat-square" alt="Inverse Kinematics" />
+<img src="https://img.shields.io/badge/Motion_Planning-1a1919?style=flat-square" alt="Motion Planning" />
+<img src="https://img.shields.io/badge/Dijkstra%27s_Algorithm-1a1919?style=flat-square" alt="Dijkstra's Algorithm" />
+<img src="https://img.shields.io/badge/Three.js-1a1919?style=flat-square&logo=threedotjs&logoColor=6bff8f" alt="Three.js" />
+<img src="https://img.shields.io/badge/Automation_Anywhere-1a1919?style=flat-square" alt="Automation Anywhere" />
+<img src="https://img.shields.io/badge/UiPath-1a1919?style=flat-square&logo=uipath&logoColor=6bff8f" alt="UiPath" />
+<img src="https://img.shields.io/badge/Make.com-1a1919?style=flat-square" alt="Make.com" />
+<img src="https://img.shields.io/badge/n8n-1a1919?style=flat-square&logo=n8n&logoColor=6bff8f" alt="n8n" />
+<img src="https://img.shields.io/badge/RPA-1a1919?style=flat-square" alt="RPA" />
 </p>
 
 **AI & Machine Learning**
 
 <p>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-<img src="https://img.shields.io/badge/spaCy-09A3D5?style=flat-square" alt="spaCy" />
-<img src="https://img.shields.io/badge/NLTK-3B7A57?style=flat-square" alt="NLTK" />
-<img src="https://img.shields.io/badge/Computer_Vision-4F46E5?style=flat-square" alt="Computer Vision" />
-<img src="https://img.shields.io/badge/NLP-4F46E5?style=flat-square" alt="NLP" />
-<img src="https://img.shields.io/badge/LLMs_%26_Agentic_AI-7C3AED?style=flat-square" alt="LLMs & Agentic AI" />
+<img src="https://img.shields.io/badge/PyTorch-1a1919?style=flat-square&logo=pytorch&logoColor=6bff8f" alt="PyTorch" />
+<img src="https://img.shields.io/badge/TensorFlow-1a1919?style=flat-square&logo=tensorflow&logoColor=6bff8f" alt="TensorFlow" />
+<img src="https://img.shields.io/badge/Hugging_Face-1a1919?style=flat-square&logo=huggingface&logoColor=6bff8f" alt="Hugging Face" />
+<img src="https://img.shields.io/badge/scikit--learn-1a1919?style=flat-square&logo=scikitlearn&logoColor=6bff8f" alt="scikit-learn" />
+<img src="https://img.shields.io/badge/NumPy-1a1919?style=flat-square&logo=numpy&logoColor=6bff8f" alt="NumPy" />
+<img src="https://img.shields.io/badge/Pandas-1a1919?style=flat-square&logo=pandas&logoColor=6bff8f" alt="Pandas" />
+<img src="https://img.shields.io/badge/spaCy-1a1919?style=flat-square" alt="spaCy" />
+<img src="https://img.shields.io/badge/NLTK-1a1919?style=flat-square" alt="NLTK" />
+<img src="https://img.shields.io/badge/Computer_Vision-1a1919?style=flat-square" alt="Computer Vision" />
+<img src="https://img.shields.io/badge/NLP-1a1919?style=flat-square" alt="NLP" />
+<img src="https://img.shields.io/badge/LLMs_%26_Agentic_AI-1a1919?style=flat-square" alt="LLMs & Agentic AI" />
 </p>
 
 **Web, APIs & Frameworks**
 
 <p>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-<img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
-<img src="https://img.shields.io/badge/Next.js_15-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js 15" />
-<img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React 19" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
-<img src="https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white" alt="Chart.js" />
+<img src="https://img.shields.io/badge/FastAPI-1a1919?style=flat-square&logo=fastapi&logoColor=6bff8f" alt="FastAPI" />
+<img src="https://img.shields.io/badge/Flask-1a1919?style=flat-square&logo=flask&logoColor=6bff8f" alt="Flask" />
+<img src="https://img.shields.io/badge/Streamlit-1a1919?style=flat-square&logo=streamlit&logoColor=6bff8f" alt="Streamlit" />
+<img src="https://img.shields.io/badge/Next.js_15-1a1919?style=flat-square&logo=nextdotjs&logoColor=6bff8f" alt="Next.js 15" />
+<img src="https://img.shields.io/badge/React_19-1a1919?style=flat-square&logo=react&logoColor=6bff8f" alt="React 19" />
+<img src="https://img.shields.io/badge/Node.js-1a1919?style=flat-square&logo=nodedotjs&logoColor=6bff8f" alt="Node.js" />
+<img src="https://img.shields.io/badge/Vite-1a1919?style=flat-square&logo=vite&logoColor=6bff8f" alt="Vite" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-1a1919?style=flat-square&logo=tailwindcss&logoColor=6bff8f" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/Supabase-1a1919?style=flat-square&logo=supabase&logoColor=6bff8f" alt="Supabase" />
+<img src="https://img.shields.io/badge/Chart.js-1a1919?style=flat-square&logo=chartdotjs&logoColor=6bff8f" alt="Chart.js" />
 </p>
 
 **Cloud, DevOps & Tools**
 
 <p>
-<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square" alt="AWS" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square" alt="Power BI" />
+<img src="https://img.shields.io/badge/AWS-1a1919?style=flat-square" alt="AWS" />
+<img src="https://img.shields.io/badge/Docker-1a1919?style=flat-square&logo=docker&logoColor=6bff8f" alt="Docker" />
+<img src="https://img.shields.io/badge/Kubernetes-1a1919?style=flat-square&logo=kubernetes&logoColor=6bff8f" alt="Kubernetes" />
+<img src="https://img.shields.io/badge/GitHub_Actions-1a1919?style=flat-square&logo=githubactions&logoColor=6bff8f" alt="GitHub Actions" />
+<img src="https://img.shields.io/badge/Vercel-1a1919?style=flat-square&logo=vercel&logoColor=6bff8f" alt="Vercel" />
+<img src="https://img.shields.io/badge/Git-1a1919?style=flat-square&logo=git&logoColor=6bff8f" alt="Git" />
+<img src="https://img.shields.io/badge/Jupyter-1a1919?style=flat-square&logo=jupyter&logoColor=6bff8f" alt="Jupyter" />
+<img src="https://img.shields.io/badge/Power_BI-1a1919?style=flat-square" alt="Power BI" />
 </p>
 
 **Core CS Concepts:** DSA (500+ Solved) · Operating Systems · OOPs · Computer Networks · DBMS · System Design
+
+<br>
+
 ---
 
-## Certifications
+## `>_ certifications`
 
 | Certification | Issuer | Year | Credential ID |
 | :--- | :--- | :---: | :--- |
@@ -199,7 +212,7 @@ Backing this is a strong software engineering and problem-solving foundation —
 
 ---
 
-## Education
+## `>_ education`
 
 - **B.Tech in Computer Science & Engineering (AI & ML)** — Lovely Professional University, Jalandhar, Punjab *(2023 – Present)* · **CGPA: 8.02 / 10**
 - **Higher Secondary (Class 12)** — Sarada Educational Institutions, Vijayawada, Andhra Pradesh *(2021 – 2023)* · **78.4%**
@@ -209,7 +222,7 @@ Backing this is a strong software engineering and problem-solving foundation —
 
 ---
 
-## Achievements & GitHub Stats
+## `>_ awards & neofetch`
 
 - **500+ DSA Problems Solved** across LeetCode, GeeksforGeeks, and HackerRank.
 - **3 Gold HackerRank Badges** (Python, Problem Solving, C++) · **5★ C++**, **4★ Python**, and **4★ C**.
@@ -217,29 +230,28 @@ Backing this is a strong software engineering and problem-solving foundation —
 <br>
 
 <div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Potluri-Naga-Venkata-Sai&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Potluri-Naga-Venkata-Sai&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Potluri-Naga-Venkata-Sai&show_icons=true&bg_color=0e0e0e&title_color=6bff8f&text_color=ebebeb&icon_color=22c55e&border_color=22c55e&count_private=true" alt="GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Potluri-Naga-Venkata-Sai&layout=compact&bg_color=0e0e0e&title_color=6bff8f&text_color=ebebeb&border_color=22c55e" alt="Top Languages" />
 </div>
 
-<div align="center">
-<img src="https://github-readme-streak-stats.demolab.com/?user=Potluri-Naga-Venkata-Sai&theme=tokyonight&hide_border=true" />
-</div>
+<br>
 
 <div align="center">
-<img src="https://komarev.com/ghpvc/?username=Potluri-Naga-Venkata-Sai&style=flat-square&color=blueviolet" alt="Profile views" />
+<img src="https://streak-stats.demolab.com?user=Potluri-Naga-Venkata-Sai&background=0e0e0e&border=22c55e&stroke=1a1919&ring=22c55e&fire=6bff8f&currStreakNum=ebebeb&sideNums=ebebeb&currStreakLabel=6bff8f&sideLabels=22c55e&dates=adaaaa" alt="GitHub Streak" />
+</div>
+
+<br>
+
+<div align="center">
+<img src="https://komarev.com/ghpvc/?username=Potluri-Naga-Venkata-Sai&style=flat-square&color=22c55e&label=PROFILE+VIEWS" alt="Profile views" />
 </div>
 
 <br>
 
 ---
 
-## Let's Connect
+## `>_ contact`
 
 <div align="center">
 
-[[https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white]](https://nagavenkatasai.vercel.app/)
-[[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white]](https://www.linkedin.com/in/naga-venkata-sai-potluri)
-[[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white]](mailto:nagavenkatasaipotluri@gmail.com)
-[[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white]](https://github.com/Potluri-Naga-Venkata-Sai)
-
-</div>
+<a href
