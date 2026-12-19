@@ -3,15 +3,15 @@
 # Naga Venkata Sai Potluri
 
 <a href="https://nagavenkatasai.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=1000&color=6BFF8F&center=true&vCenter=true&width=720&height=42&lines=Naga%40portfolio%3A~%24+whoami;Robotics+%26+Automation+Engineer+%7C+AI+%26+Software+Developer;B.Tech+CSE+(AI+%26+ML)+%C2%B7+LPU+%C2%B7+Class+of+2027+%C2%B7+CGPA+8.02" alt="Portfolio Terminal Typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=1000&color=6BFF8F&background=0E0E0E&center=true&vCenter=true&width=720&height=48&lines=Naga%40portfolio%3A~%24+whoami;Robotics+%26+Automation+Engineer+%7C+AI+%26+Software+Developer;B.Tech+CSE+(AI+%26+ML)+%C2%B7+LPU+%C2%B7+Class+of+2027+%C2%B7+CGPA+8.02" alt="Portfolio Terminal Typing" />
 </a>
 
-<br>
+<br><br>
 
-<a href="https://nagavenkatasai.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-22c55e?style=for-the-badge&logo=vercel&logoColor=0e0e0e" alt="Portfolio" /></a>&nbsp;
+<a href="https://nagavenkatasai.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-15803d?style=for-the-badge&logo=vercel&logoColor=ffffff" alt="Portfolio" /></a>&nbsp;
 <a href="https://www.linkedin.com/in/naga-venkata-sai-potluri"><img src="https://img.shields.io/badge/LINKEDIN-1a1919?style=for-the-badge" alt="LinkedIn" /></a>&nbsp;
-<a href="mailto:nagavenkatasaipotluri@gmail.com"><img src="https://img.shields.io/badge/EMAIL-1a1919?style=for-the-badge&logo=gmail&logoColor=22c55e" alt="Email" /></a>&nbsp;
-<a href="https://github.com/Potluri-Naga-Venkata-Sai"><img src="https://img.shields.io/badge/GITHUB-1a1919?style=for-the-badge&logo=github&logoColor=22c55e" alt="GitHub" /></a>
+<a href="mailto:nagavenkatasaipotluri@gmail.com"><img src="https://img.shields.io/badge/EMAIL-1a1919?style=for-the-badge&logo=gmail&logoColor=6bff8f" alt="Email" /></a>&nbsp;
+<a href="https://github.com/Potluri-Naga-Venkata-Sai"><img src="https://img.shields.io/badge/GITHUB-1a1919?style=for-the-badge&logo=github&logoColor=6bff8f" alt="GitHub" /></a>
 
 <br>
 
@@ -19,11 +19,16 @@
 <a href="https://www.kaggle.com/potlurisai"><img src="https://img.shields.io/badge/Kaggle-0e0e0e?style=flat-square&logo=kaggle&logoColor=6bff8f" alt="Kaggle" /></a>
 <a href="https://www.hackerrank.com/profile/nagavenkatasaip1"><img src="https://img.shields.io/badge/HackerRank-0e0e0e?style=flat-square&logo=hackerrank&logoColor=6bff8f" alt="HackerRank" /></a>
 <a href="https://www.geeksforgeeks.org/profile/nagavenkataht5c"><img src="https://img.shields.io/badge/GeeksforGeeks-0e0e0e?style=flat-square&logo=geeksforgeeks&logoColor=6bff8f" alt="GeeksforGeeks" /></a>
-<a href="https://nagavenkatasai.vercel.app/cv-robotics.pdf"><img src="https://img.shields.io/badge/CV-Robotics-22c55e?style=flat-square&labelColor=0e0e0e" alt="Robotics CV" /></a>
-<a href="https://nagavenkatasai.vercel.app/cv-aiml.pdf"><img src="https://img.shields.io/badge/CV-AI_%2F_ML-22c55e?style=flat-square&labelColor=0e0e0e" alt="AI/ML CV" /></a>
-<a href="https://drive.google.com/file/d/1SFNJbVUM0eo1OreCMr3veQY7eZYIgLA0/view?usp=sharing"><img src="https://img.shields.io/badge/Video-Portfolio-22c55e?style=flat-square&labelColor=0e0e0e" alt="Video Portfolio" /></a>
+<a href="https://nagavenkatasai.vercel.app/cv-robotics.pdf"><img src="https://img.shields.io/badge/CV-Robotics-15803d?style=flat-square&labelColor=0e0e0e" alt="Robotics CV" /></a>
+<a href="https://nagavenkatasai.vercel.app/cv-aiml.pdf"><img src="https://img.shields.io/badge/CV-AI_%2F_ML-15803d?style=flat-square&labelColor=0e0e0e" alt="AI/ML CV" /></a>
+<a href="https://drive.google.com/file/d/1SFNJbVUM0eo1OreCMr3veQY7eZYIgLA0/view?usp=sharing"><img src="https://img.shields.io/badge/Video-Portfolio-15803d?style=flat-square&labelColor=0e0e0e" alt="Video Portfolio" /></a>
 
 </div>
+
+<br>
+
+---
+
 ## `>_ whoami`
 
 Hi! I'm **Naga Venkata Sai Potluri**, a Robotics & Automation Engineer and AI & Software Developer pursuing my B.Tech in Computer Science & Engineering (AI & ML) at **Lovely Professional University** (CGPA: **8.02**, Class of 2027).
@@ -97,7 +102,20 @@ Backing this is a strong software engineering and problem-solving foundation —
 ## `>_ skills`
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,c,java,py,ts,js,go,pytorch,tensorflow,fastapi,flask,nextjs,react,vite,tailwind,supabase,mongodb,aws,docker,kubernetes&perline=10&theme=dark" alt="Tech Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=cpp,c,java,py,ts,js,go,mongodb,mysql,cmake,pytorch,tensorflow,sklearn,fastapi,flask,nextjs,react,nodejs,vite,tailwind,supabase,threejs,aws,docker,kubernetes,githubactions,vercel,git,github,vscode&perline=10&theme=dark" alt="Tech Stack Icons" />
+</div>
+
+<br>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Hugging_Face-0e0e0e?style=flat-square&logo=huggingface&logoColor=6bff8f" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/NumPy-0e0e0e?style=flat-square&logo=numpy&logoColor=6bff8f" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Pandas-0e0e0e?style=flat-square&logo=pandas&logoColor=6bff8f" alt="Pandas" />
+  <img src="https://img.shields.io/badge/Streamlit-0e0e0e?style=flat-square&logo=streamlit&logoColor=6bff8f" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/Chart.js-0e0e0e?style=flat-square&logo=chartdotjs&logoColor=6bff8f" alt="Chart.js" />
+  <img src="https://img.shields.io/badge/Jupyter-0e0e0e?style=flat-square&logo=jupyter&logoColor=6bff8f" alt="Jupyter" />
+  <img src="https://img.shields.io/badge/UiPath-0e0e0e?style=flat-square&logo=uipath&logoColor=6bff8f" alt="UiPath" />
+  <img src="https://img.shields.io/badge/n8n-0e0e0e?style=flat-square&logo=n8n&logoColor=6bff8f" alt="n8n" />
 </div>
 
 <br>
@@ -112,6 +130,10 @@ Backing this is a strong software engineering and problem-solving foundation —
 | **`tools`** | `Git` `GitHub` `Jupyter Notebook` `VS Code` `Power BI` `MediaPipe` `Monaco Editor` |
 | **`core cs`** | `DSA (500+ Solved)` `Operating Systems` `OOPs` `Computer Networks` `DBMS` `System Design` |
 
+<br>
+
+---
+
 ## `>_ certifications`
 
 | Certification | Issuer | Year | Credential ID |
@@ -120,7 +142,7 @@ Backing this is a strong software engineering and problem-solving foundation —
 | **Agentic AI Certified Foundations Associate** | Oracle University | 2026 | `103458040AAI26OFA` |
 | **Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate** | Oracle University | 2026 | `103458040OCI25AICFA` |
 | **Introduction to Software Engineering** | IBM · Coursera | 2026 | `DIW247M1WYOK` |
-| **Certified Essentials Automation Professional** | Automation Anywhere | 2025 | `AAESSE2024A360 - 167790946` |
+| **Certified Essentials Automation Professional** | Automation Anywhere | 2025 | `AAESSE2024A360-167790946` |
 | **AI-Powered NLP** | Algo Tutor Academy | 2025 | — |
 | **Advanced Data Science & Generative AI** | Algo Tutor Academy | 2025 | — |
 | **SQL (Basic)** | HackerRank | 2024 | — |
@@ -150,20 +172,20 @@ Backing this is a strong software engineering and problem-solving foundation —
 <br>
 
 <div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Potluri-Naga-Venkata-Sai&show_icons=true&bg_color=0e0e0e&title_color=6bff8f&text_color=ebebeb&icon_color=22c55e&border_color=22c55e&count_private=true" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Potluri-Naga-Venkata-Sai&layout=compact&bg_color=0e0e0e&title_color=6bff8f&text_color=ebebeb&border_color=22c55e" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Potluri-Naga-Venkata-Sai&show_icons=true&bg_color=0e0e0e&title_color=6bff8f&text_color=ebebeb&icon_color=22c55e&border_color=22c55e&count_private=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Potluri-Naga-Venkata-Sai&layout=compact&bg_color=0e0e0e&title_color=6bff8f&text_color=ebebeb&border_color=22c55e" alt="Top Languages" />
 </div>
 
 <br>
 
 <div align="center">
-<img src="https://streak-stats.demolab.com?user=Potluri-Naga-Venkata-Sai&background=0e0e0e&border=22c55e&stroke=1a1919&ring=22c55e&fire=6bff8f&currStreakNum=ebebeb&sideNums=ebebeb&currStreakLabel=6bff8f&sideLabels=22c55e&dates=adaaaa" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=Potluri-Naga-Venkata-Sai&background=0e0e0e&border=22c55e&stroke=1a1919&ring=22c55e&fire=6bff8f&currStreakNum=ebebeb&sideNums=ebebeb&currStreakLabel=6bff8f&sideLabels=22c55e&dates=adaaaa" alt="GitHub Streak" />
 </div>
 
 <br>
 
 <div align="center">
-<img src="https://komarev.com/ghpvc/?username=Potluri-Naga-Venkata-Sai&style=flat-square&color=22c55e&label=PROFILE+VIEWS" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Potluri-Naga-Venkata-Sai&style=flat-square&color=15803d&label=PROFILE+VIEWS" alt="Profile views" />
 </div>
 
 <br>
@@ -174,9 +196,9 @@ Backing this is a strong software engineering and problem-solving foundation —
 
 <div align="center">
 
-<a href="https://nagavenkatasai.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-22c55e?style=for-the-badge&logo=vercel&logoColor=0e0e0e" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/naga-venkata-sai-potluri"><img src="https://img.shields.io/badge/LINKEDIN-1a1919?style=for-the-badge" alt="LinkedIn" /></a>
-<a href="mailto:nagavenkatasaipotluri@gmail.com"><img src="https://img.shields.io/badge/EMAIL-1a1919?style=for-the-badge&logo=gmail&logoColor=22c55e" alt="Email" /></a>
-<a href="https://github.com/Potluri-Naga-Venkata-Sai"><img src="https://img.shields.io/badge/GITHUB-1a1919?style=for-the-badge&logo=github&logoColor=22c55e" alt="GitHub" /></a>
+<a href="https://nagavenkatasai.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-15803d?style=for-the-badge&logo=vercel&logoColor=ffffff" alt="Portfolio" /></a>&nbsp;
+<a href="https://www.linkedin.com/in/naga-venkata-sai-potluri"><img src="https://img.shields.io/badge/LINKEDIN-1a1919?style=for-the-badge" alt="LinkedIn" /></a>&nbsp;
+<a href="mailto:nagavenkatasaipotluri@gmail.com"><img src="https://img.shields.io/badge/EMAIL-1a1919?style=for-the-badge&logo=gmail&logoColor=6bff8f" alt="Email" /></a>&nbsp;
+<a href="https://github.com/Potluri-Naga-Venkata-Sai"><img src="https://img.shields.io/badge/GITHUB-1a1919?style=for-the-badge&logo=github&logoColor=6bff8f" alt="GitHub" /></a>
 
 </div>
